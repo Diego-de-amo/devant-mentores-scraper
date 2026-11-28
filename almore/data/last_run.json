@@ -1,27 +1,44 @@
 {
-  "data": "2026-11-27",
+  "data": "2026-11-28",
   "nichos": [
-    "Agro",
     "Indústria",
     "Franquias",
     "Moda",
     "Beleza",
     "Academias e fitness",
     "Pet",
-    "Educação"
+    "Educação",
+    "Infoprodutores",
+    "Vendas",
+    "Gestão",
+    "Advocacia",
+    "Transportadoras e logística",
+    "Oficinas mecânicas",
+    "Farmácias",
+    "Supermercados",
+    "Tecnologia e SaaS",
+    "Delivery",
+    "Mercado Livre e Shopee",
+    "Importação",
+    "Estratégias digitais",
+    "Autopeças",
+    "E-commerce",
+    "Prestadores de serviço",
+    "Marketing digital"
   ],
-  "buscas": 42,
+  "buscas": 92,
   "fetches": 40,
-  "anomalias_duckduckgo": 19,
+  "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 21,
-    "bing": 2
+    "duckduckgo": 12,
+    "bing": 11
   },
   "bloqueios": {
-    "duckduckgo": 17
+    "duckduckgo": 48,
+    "bing_irrelevante": 5
   },
-  "candidatos": 107,
-  "enriquecimentos": 7,
+  "candidatos": 54,
+  "enriquecimentos": 11,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -29,37 +46,36 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 70,
-    "sem_publico": 17,
-    "sem_contato": 14,
     "instituicao": 1,
-    "artigo": 1,
+    "duplicado": 32,
+    "sem_publico": 10,
+    "sem_contato": 7,
     "sem_mentoria": 1
   },
   "aprovados": 3,
   "novos": 3,
-  "csv_dia": "data/mentores_2026-11-27.csv",
+  "csv_dia": "data/mentores_2026-11-28.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Mentoria Autoridade Agro",
-      "nicho": "Agro",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Empresarial e Corporativa para Equipes",
+      "nome": "Mundo RH",
       "nicho": "Indústria",
+      "instagram_handle": "mundorhonline",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Checklist Minha Franquia",
+      "nicho": "Franquias",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "MENIX SOLUCOES EMPRESARIAIS",
-      "nicho": "Moda",
+      "nome": "Mentoria Método CRV",
+      "nicho": "Franquias",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
