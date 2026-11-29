@@ -1,7 +1,6 @@
 {
-  "data": "2026-11-28",
+  "data": "2026-11-29",
   "nichos": [
-    "Indústria",
     "Franquias",
     "Moda",
     "Beleza",
@@ -9,36 +8,20 @@
     "Pet",
     "Educação",
     "Infoprodutores",
-    "Vendas",
-    "Gestão",
-    "Advocacia",
-    "Transportadoras e logística",
-    "Oficinas mecânicas",
-    "Farmácias",
-    "Supermercados",
-    "Tecnologia e SaaS",
-    "Delivery",
-    "Mercado Livre e Shopee",
-    "Importação",
-    "Estratégias digitais",
-    "Autopeças",
-    "E-commerce",
-    "Prestadores de serviço",
-    "Marketing digital"
+    "Vendas"
   ],
-  "buscas": 92,
+  "buscas": 42,
   "fetches": 40,
-  "anomalias_duckduckgo": 50,
+  "anomalias_duckduckgo": 10,
   "provedores": {
-    "duckduckgo": 12,
-    "bing": 11
+    "duckduckgo": 30
   },
   "bloqueios": {
-    "duckduckgo": 48,
-    "bing_irrelevante": 5
+    "duckduckgo": 8,
+    "bing_irrelevante": 2
   },
-  "candidatos": 54,
-  "enriquecimentos": 11,
+  "candidatos": 119,
+  "enriquecimentos": 4,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,36 +29,149 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
+    "duplicado": 44,
     "instituicao": 1,
-    "duplicado": 32,
-    "sem_publico": 10,
-    "sem_contato": 7,
+    "idioma": 1,
+    "sem_contato": 19,
+    "sem_publico": 36,
     "sem_mentoria": 1
   },
-  "aprovados": 3,
-  "novos": 3,
-  "csv_dia": "data/mentores_2026-11-28.csv",
+  "aprovados": 17,
+  "novos": 17,
+  "csv_dia": "data/mentores_2026-11-29.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Mundo RH",
-      "nicho": "Indústria",
-      "instagram_handle": "mundorhonline",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Checklist Minha Franquia",
-      "nicho": "Franquias",
+      "nome": "Rocket Mentoring School — Curso de Mentoria e Formação de Mentores",
+      "nicho": "Educação",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Mentoria Método CRV",
-      "nicho": "Franquias",
+      "nome": "Artur Monteiro",
+      "nicho": "Infoprodutores",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Clube Fórmula",
+      "nicho": "Pet",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de alta Performance para Donos de Escola",
+      "nicho": "Educação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "MENTORIA-EXPERIMENTAL",
+      "nicho": "Infoprodutores",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "The Pet Manager",
+      "nicho": "Pet",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Dricoléo",
+      "nicho": "Infoprodutores",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Galpão Sports Academia",
+      "nicho": "Academias e fitness",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Home_Helênica",
+      "nicho": "Educação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentor Pet: Gestão de Lucro para Pet Shops",
+      "nicho": "Pet",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentora Pet",
+      "nicho": "Pet",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria em grupo com Técnicas de Coaching para Pet Shop",
+      "nicho": "Pet",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria em Lançamento de Infoprodutos",
+      "nicho": "Infoprodutores",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentorias Estratégicas",
+      "nicho": "Academias e fitness",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Next Fashion",
+      "nicho": "Moda",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Fran Mendonça",
+      "nicho": "Pet",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Hospital Veterinária",
+      "nicho": "Pet",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
