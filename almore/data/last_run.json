@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "nichos": [
-    "Academias e fitness",
     "Pet",
     "Educação",
     "Infoprodutores",
@@ -24,21 +23,22 @@
     "Varejo",
     "Food service",
     "Clínicas e saúde",
-    "Estética"
+    "Estética",
+    "Odontologia"
   ],
-  "buscas": 90,
-  "fetches": 28,
+  "buscas": 89,
+  "fetches": 40,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 6,
-    "bing": 10
+    "duckduckgo": 15,
+    "bing": 9
   },
   "bloqueios": {
     "duckduckgo": 48,
-    "bing_irrelevante": 8
+    "bing_irrelevante": 4
   },
-  "candidatos": 28,
-  "enriquecimentos": 10,
+  "candidatos": 62,
+  "enriquecimentos": 9,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,43 +46,156 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
+    "duplicado": 17,
     "instituicao": 1,
-    "duplicado": 15,
-    "sem_publico": 5,
-    "sem_contato": 3
+    "idioma": 1,
+    "sem_contato": 7,
+    "sem_publico": 18
   },
-  "aprovados": 4,
-  "novos": 4,
-  "csv_dia": "data/mentores_2026-12-02.csv",
+  "aprovados": 18,
+  "novos": 18,
+  "csv_dia": "data/mentores_2026-12-03.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Be[tter] Mentoring",
-      "nicho": "Academias e fitness",
-      "instagram_handle": "better.mentoria",
+      "nome": "Primeiro hub de mentorias exclusivo para gestores de escolas privadas ...",
+      "nicho": "Educação",
+      "instagram_handle": "economiasp",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Academia de Mentores: Transforme o seu conhecimento em uma mentoria de ...",
-      "nicho": "Academias e fitness",
-      "instagram_handle": "tutoryoficial",
+      "nome": "Buddy Club®",
+      "nicho": "Pet",
+      "instagram_handle": "visitebuddyclub",
+      "seguidores": "",
+      "cidade_uf": "Brasília/DF",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Asa Mentoria",
+      "nicho": "Educação",
+      "instagram_handle": "asamentoria",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Treinamentos e Mentorias Corporativas",
-      "nicho": "Academias e fitness",
-      "instagram_handle": "mentorei_",
+      "nome": "Impulsione Suas Vendas",
+      "nicho": "Vendas",
+      "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "GF OFICIAL",
-      "nicho": "Academias e fitness",
+      "nome": "Mateus Cortez",
+      "nicho": "Infoprodutores",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Avalanche",
+      "nicho": "Infoprodutores",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Em Vendas -",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Vet",
+      "nicho": "Pet",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Nacrê",
+      "nicho": "Educação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "ClaxClub",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Formação de Mentores",
+      "nicho": "Educação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de Vendas para Empresários e Líderes",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "O Conselho Escolar",
+      "nicho": "Educação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Julio Vieitas Consultoria Educacional / Mentoria",
+      "nicho": "Educação",
+      "instagram_handle": "juliovieitasconsultoria",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "AECEP",
+      "nicho": "Educação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Aline Cristina Pedagogia",
+      "nicho": "Educação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Grátis: ATIVIDADE AVALIATIVA Curso de Aperfeiçoamento em Mentoria de ...",
+      "nicho": "Educação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de Vendas: o que você precisa saber para contratar uma",
+      "nicho": "Vendas",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
