@@ -1,27 +1,44 @@
 {
-  "data": "2026-12-04",
+  "data": "2026-12-05",
   "nichos": [
-    "Educação",
     "Infoprodutores",
     "Vendas",
     "Gestão",
     "Advocacia",
     "Transportadoras e logística",
     "Oficinas mecânicas",
-    "Farmácias"
+    "Farmácias",
+    "Supermercados",
+    "Tecnologia e SaaS",
+    "Delivery",
+    "Mercado Livre e Shopee",
+    "Importação",
+    "Estratégias digitais",
+    "Autopeças",
+    "E-commerce",
+    "Prestadores de serviço",
+    "Marketing digital",
+    "Varejo",
+    "Food service",
+    "Clínicas e saúde",
+    "Estética",
+    "Odontologia",
+    "Imobiliário",
+    "Construção"
   ],
-  "buscas": 50,
-  "fetches": 40,
-  "anomalias_duckduckgo": 9,
+  "buscas": 81,
+  "fetches": 22,
+  "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 39,
-    "bing": 2
+    "duckduckgo": 3,
+    "bing": 7
   },
   "bloqueios": {
-    "duckduckgo": 7
+    "duckduckgo": 48,
+    "bing_irrelevante": 8
   },
-  "candidatos": 154,
-  "enriquecimentos": 10,
+  "candidatos": 22,
+  "enriquecimentos": 5,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -29,331 +46,26 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 32,
     "instituicao": 1,
-    "idioma": 2,
-    "sem_contato": 21,
-    "sem_publico": 38
+    "duplicado": 6,
+    "sem_contato": 4,
+    "sem_publico": 8
   },
-  "aprovados": 60,
-  "novos": 50,
-  "csv_dia": "data/mentores_2026-12-04.csv",
+  "aprovados": 3,
+  "novos": 3,
+  "csv_dia": "data/mentores_2026-12-05.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Álvaro Matheus Junior",
-      "nicho": "Educação",
-      "instagram_handle": "alvaromjrmentor",
+      "nome": "Lançadora Digital",
+      "nicho": "Infoprodutores",
+      "instagram_handle": "lancadoradigital",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Mentora De Escolas",
-      "nicho": "Educação",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "EBEM",
-      "nicho": "Educação",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "ImLog Acelera",
-      "nicho": "Transportadoras e logística",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "RC Expertise em Educação",
-      "nicho": "Educação",
-      "instagram_handle": "rc_expertiseemeducacao",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Alexandre Bogaciovas",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Barra4 Mentoria",
-      "nicho": "Oficinas mecânicas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Clube Cabral: mentoria para donos de escritório de advocacia",
-      "nicho": "Advocacia",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Conselho Consultivo para Transportadoras",
-      "nicho": "Transportadoras e logística",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Forjado no Fogo — Mentoria para Donos de Oficina",
-      "nicho": "Oficinas mecânicas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Guru de Negócios",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Akio Legacy",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Comercial para desenvolver",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Empresários 10x",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Jurídica",
-      "nicho": "Advocacia",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Mecânico que Lucra",
-      "nicho": "Oficinas mecânicas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Suporte para pequenas e médias empresas no planejamento de 2027",
-      "nicho": "Gestão",
-      "instagram_handle": "vejamais",
-      "seguidores": "",
-      "cidade_uf": "São Paulo/SP",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria empresarial para donos de PME",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "Belo Horizonte/MG",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "academiadotransportador.com.br",
-      "nicho": "Transportadoras e logística",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Amilson Mentor",
-      "nicho": "Farmácias",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Bórea",
-      "nicho": "Advocacia",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "De atleta a mentor de empresários: o novo jogo de Diego Ribas",
-      "nicho": "Transportadoras e logística",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Edjane Bezerra",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Escala Jurídico — Mentoria para escritórios de advocacia",
-      "nicho": "Advocacia",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Faz a Conta Comigo",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Founder One",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Giséle Pachecco",
-      "nicho": "Transportadoras e logística",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "GoMentor",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Granvie Group",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "LIGA DBZ",
-      "nicho": "Advocacia",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria e coaching em transporte acelerando sua estrategia de ...",
-      "nicho": "Transportadoras e logística",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "MENTORIA GRATUITA",
-      "nicho": "Farmácias",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Minucci RP",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "NOVA SBE Voice Leadership Initiative",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Oficina Forte — Mentoria de Gestão para Donos de Oficina Mecânica",
-      "nicho": "Oficinas mecânicas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Oficina PRO",
-      "nicho": "Oficinas mecânicas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Rafaél Souza",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Strong Academy — Mentoria para Donos de Oficinas Mecânicas",
-      "nicho": "Oficinas mecânicas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Transforme Seu Sonho em ...",
-      "nicho": "Oficinas mecânicas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Venda Todo Santo Dia",
+      "nome": "Classe A — Mentoria Premium para Infoprodutores",
       "nicho": "Infoprodutores",
       "instagram_handle": "",
       "seguidores": "",
@@ -361,80 +73,8 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "MDO",
-      "nicho": "Educação",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Isabel Schittini",
-      "nicho": "Farmácias",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Coletiva: Vendas & Escala de Times Comerciais",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria De Vendas E Palestras",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Dra. Roberta Santana",
-      "nicho": "Transportadoras e logística",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Profissional em Vendas B2B",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Vértice",
-      "nicho": "Advocacia",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Ana Luisa Caetano Advogados",
-      "nicho": "Advocacia",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Daniele Motta — Mentoria para Vendas e Trade Marketing",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "ESA OAB BA",
-      "nicho": "Advocacia",
+      "nome": "Edilson Gonçalves",
+      "nicho": "Infoprodutores",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
