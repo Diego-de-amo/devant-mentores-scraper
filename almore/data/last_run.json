@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "nichos": [
-    "Infoprodutores",
     "Vendas",
     "Gestão",
     "Advocacia",
@@ -24,21 +23,22 @@
     "Estética",
     "Odontologia",
     "Imobiliário",
-    "Construção"
+    "Construção",
+    "Agro"
   ],
-  "buscas": 81,
-  "fetches": 22,
+  "buscas": 97,
+  "fetches": 40,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 3,
-    "bing": 7
+    "duckduckgo": 9,
+    "bing": 13
   },
   "bloqueios": {
     "duckduckgo": 48,
-    "bing_irrelevante": 8
+    "bing_irrelevante": 7
   },
-  "candidatos": 22,
-  "enriquecimentos": 5,
+  "candidatos": 49,
+  "enriquecimentos": 13,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -47,34 +47,122 @@
   },
   "descartes": {
     "instituicao": 1,
-    "duplicado": 6,
-    "sem_contato": 4,
-    "sem_publico": 8
+    "duplicado": 31,
+    "sem_publico": 1,
+    "sem_contato": 2
   },
-  "aprovados": 3,
-  "novos": 3,
-  "csv_dia": "data/mentores_2026-12-05.csv",
+  "aprovados": 14,
+  "novos": 14,
+  "csv_dia": "data/mentores_2026-12-06.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Lançadora Digital",
-      "nicho": "Infoprodutores",
-      "instagram_handle": "lancadoradigital",
+      "nome": "Samuel Basso",
+      "nicho": "Gestão",
+      "instagram_handle": "samuelbasso",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Classe A — Mentoria Premium para Infoprodutores",
-      "nicho": "Infoprodutores",
+      "nome": "Top2You",
+      "nicho": "Vendas",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Edilson Gonçalves",
-      "nicho": "Infoprodutores",
+      "nome": "Giovana Vieira",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Ilidiane Costa",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Empresarial para Donos e Sócios",
+      "nicho": "Gestão",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Estratégica para Empresas e Profissionais",
+      "nicho": "Gestão",
+      "instagram_handle": "mentorprobr",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentorias Comerciais",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de Vendas para Líderes e Profissionais B2B",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria empresarial para pequenas empresas",
+      "nicho": "Gestão",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Plataforma Mentorar para programas corporativos",
+      "nicho": "Gestão",
+      "instagram_handle": "plataformamentorar",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "PME Mentoria",
+      "nicho": "Gestão",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Sueli Ruiz",
+      "nicho": "Gestão",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Decisões Estratégicas",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "IGNIS Mentoria Executiva",
+      "nicho": "Vendas",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
