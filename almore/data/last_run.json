@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "nichos": [
-    "Gestão",
     "Advocacia",
     "Transportadoras e logística",
     "Oficinas mecânicas",
@@ -24,20 +23,21 @@
     "Imobiliário",
     "Construção",
     "Agro",
-    "Indústria"
+    "Indústria",
+    "Franquias"
   ],
   "buscas": 86,
-  "fetches": 23,
+  "fetches": 40,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 4,
+    "duckduckgo": 12,
     "bing": 8
   },
   "bloqueios": {
     "duckduckgo": 48,
-    "bing_irrelevante": 9
+    "bing_irrelevante": 5
   },
-  "candidatos": 24,
+  "candidatos": 47,
   "enriquecimentos": 8,
   "instagram": {
     "tentativas": 1,
@@ -46,27 +46,114 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "instituicao": 1,
-    "duplicado": 18,
-    "sem_publico": 1,
-    "sem_contato": 2
+    "duplicado": 23,
+    "sem_contato": 4,
+    "sem_publico": 7
   },
-  "aprovados": 2,
-  "novos": 2,
-  "csv_dia": "data/mentores_2026-12-07.csv",
+  "aprovados": 13,
+  "novos": 13,
+  "csv_dia": "data/mentores_2026-12-08.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Estado de Minas",
-      "nicho": "Gestão",
-      "instagram_handle": "estadodeminas",
+      "nome": "Cursos e Mentorias",
+      "nicho": "Transportadoras e logística",
+      "instagram_handle": "mironlogistica",
       "seguidores": "",
-      "cidade_uf": "Minas Gerais/MG",
+      "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "reactionconsultoria",
-      "nicho": "Gestão",
+      "nome": "Elcio Ghioto",
+      "nicho": "Advocacia",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "São Carlos/SP",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Rafael Pisoni",
+      "nicho": "Advocacia",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Juliano Nicola Sangalli",
+      "nicho": "Advocacia",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Santos Advocacia",
+      "nicho": "Advocacia",
+      "instagram_handle": "santosb.adv",
+      "seguidores": "",
+      "cidade_uf": "São José/SC",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Vagno Rodrigues",
+      "nicho": "Transportadoras e logística",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Gestão de Escritório de Advocacia",
+      "nicho": "Advocacia",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Luciano Capistrano",
+      "nicho": "Transportadoras e logística",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de Carreira Jurídica",
+      "nicho": "Advocacia",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Correias Mercúrio",
+      "nicho": "Transportadoras e logística",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Advocacia",
+      "nicho": "Advocacia",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "RAGAGI",
+      "nicho": "Transportadoras e logística",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "HUMMES Mentoria & Performance",
+      "nicho": "Advocacia",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
