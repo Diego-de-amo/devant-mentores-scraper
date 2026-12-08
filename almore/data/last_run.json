@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "nichos": [
-    "Vendas",
     "Gestão",
     "Advocacia",
     "Transportadoras e logística",
@@ -24,21 +23,22 @@
     "Odontologia",
     "Imobiliário",
     "Construção",
-    "Agro"
+    "Agro",
+    "Indústria"
   ],
-  "buscas": 97,
-  "fetches": 40,
+  "buscas": 86,
+  "fetches": 23,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 9,
-    "bing": 13
+    "duckduckgo": 4,
+    "bing": 8
   },
   "bloqueios": {
     "duckduckgo": 48,
-    "bing_irrelevante": 7
+    "bing_irrelevante": 9
   },
-  "candidatos": 49,
-  "enriquecimentos": 13,
+  "candidatos": 24,
+  "enriquecimentos": 8,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -47,122 +47,26 @@
   },
   "descartes": {
     "instituicao": 1,
-    "duplicado": 31,
+    "duplicado": 18,
     "sem_publico": 1,
     "sem_contato": 2
   },
-  "aprovados": 14,
-  "novos": 14,
-  "csv_dia": "data/mentores_2026-12-06.csv",
+  "aprovados": 2,
+  "novos": 2,
+  "csv_dia": "data/mentores_2026-12-07.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Samuel Basso",
+      "nome": "Estado de Minas",
       "nicho": "Gestão",
-      "instagram_handle": "samuelbasso",
+      "instagram_handle": "estadodeminas",
       "seguidores": "",
-      "cidade_uf": "",
+      "cidade_uf": "Minas Gerais/MG",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Top2You",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Giovana Vieira",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Ilidiane Costa",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Empresarial para Donos e Sócios",
+      "nome": "reactionconsultoria",
       "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Estratégica para Empresas e Profissionais",
-      "nicho": "Gestão",
-      "instagram_handle": "mentorprobr",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentorias Comerciais",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria de Vendas para Líderes e Profissionais B2B",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria empresarial para pequenas empresas",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Plataforma Mentorar para programas corporativos",
-      "nicho": "Gestão",
-      "instagram_handle": "plataformamentorar",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "PME Mentoria",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Sueli Ruiz",
-      "nicho": "Gestão",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Decisões Estratégicas",
-      "nicho": "Vendas",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "IGNIS Mentoria Executiva",
-      "nicho": "Vendas",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
