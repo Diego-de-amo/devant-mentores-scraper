@@ -1,8 +1,6 @@
 {
-  "data": "2026-12-09",
+  "data": "2026-12-11",
   "nichos": [
-    "Transportadoras e logística",
-    "Oficinas mecânicas",
     "Farmácias",
     "Supermercados",
     "Tecnologia e SaaS",
@@ -10,35 +8,20 @@
     "Mercado Livre e Shopee",
     "Importação",
     "Estratégias digitais",
-    "Autopeças",
-    "E-commerce",
-    "Prestadores de serviço",
-    "Marketing digital",
-    "Varejo",
-    "Food service",
-    "Clínicas e saúde",
-    "Estética",
-    "Odontologia",
-    "Imobiliário",
-    "Construção",
-    "Agro",
-    "Indústria",
-    "Franquias",
-    "Moda"
+    "Autopeças"
   ],
-  "buscas": 77,
-  "fetches": 15,
-  "anomalias_duckduckgo": 50,
+  "buscas": 43,
+  "fetches": 40,
+  "anomalias_duckduckgo": 12,
   "provedores": {
-    "duckduckgo": 3,
-    "bing": 3
+    "duckduckgo": 29
   },
   "bloqueios": {
-    "duckduckgo": 48,
-    "bing_irrelevante": 10
+    "duckduckgo": 10,
+    "bing_irrelevante": 2
   },
-  "candidatos": 17,
-  "enriquecimentos": 3,
+  "candidatos": 128,
+  "enriquecimentos": 4,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,18 +29,109 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 11,
-    "sem_publico": 4,
-    "sem_contato": 1
+    "duplicado": 58,
+    "instituicao": 3,
+    "sem_contato": 29,
+    "idioma": 1,
+    "sem_publico": 24,
+    "sem_mentoria": 1
   },
-  "aprovados": 1,
-  "novos": 1,
-  "csv_dia": "data/mentores_2026-12-09.csv",
+  "aprovados": 12,
+  "novos": 12,
+  "csv_dia": "data/mentores_2026-12-11.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Fórmula do Transporte",
-      "nicho": "Transportadoras e logística",
+      "nome": "Adão Fonseca",
+      "nicho": "Farmácias",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Leandro Salgadeiro — Mentoria Delivery de Salgados e Doces",
+      "nicho": "Delivery",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "Belo Horizonte/MG",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Individual",
+      "nicho": "Farmácias",
+      "instagram_handle": "jcpharma_",
+      "seguidores": "",
+      "cidade_uf": "Vitória/ES",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Do Zero ao SaaS — Mentoria",
+      "nicho": "Tecnologia e SaaS",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Completa Tráfego Pago",
+      "nicho": "Estratégias digitais",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Camila Hermano",
+      "nicho": "Importação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Helder Leite",
+      "nicho": "Delivery",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Imperador dos Deliverys",
+      "nicho": "Delivery",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Instituto Pulsa Farma",
+      "nicho": "Farmácias",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Karina Soeiro",
+      "nicho": "Farmácias",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentores Magistrais",
+      "nicho": "Farmácias",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Ramon Figueiredo",
+      "nicho": "Importação",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
