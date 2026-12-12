@@ -1,27 +1,27 @@
 {
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "nichos": [
-    "Farmácias",
     "Supermercados",
     "Tecnologia e SaaS",
     "Delivery",
     "Mercado Livre e Shopee",
     "Importação",
     "Estratégias digitais",
-    "Autopeças"
+    "Autopeças",
+    "E-commerce"
   ],
-  "buscas": 43,
+  "buscas": 44,
   "fetches": 40,
-  "anomalias_duckduckgo": 12,
+  "anomalias_duckduckgo": 27,
   "provedores": {
-    "duckduckgo": 29
+    "duckduckgo": 15
   },
   "bloqueios": {
-    "duckduckgo": 10,
+    "duckduckgo": 25,
     "bing_irrelevante": 2
   },
-  "candidatos": 128,
-  "enriquecimentos": 4,
+  "candidatos": 72,
+  "enriquecimentos": 8,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -29,44 +29,28 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 58,
-    "instituicao": 3,
-    "sem_contato": 29,
+    "instituicao": 2,
+    "duplicado": 36,
+    "sem_contato": 14,
+    "sem_publico": 10,
     "idioma": 1,
-    "sem_publico": 24,
-    "sem_mentoria": 1
+    "sem_mentoria": 2
   },
-  "aprovados": 12,
-  "novos": 12,
-  "csv_dia": "data/mentores_2026-12-11.csv",
+  "aprovados": 7,
+  "novos": 7,
+  "csv_dia": "data/mentores_2026-12-12.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Adão Fonseca",
-      "nicho": "Farmácias",
-      "instagram_handle": "",
+      "nome": "Mentores (as) InovAtiva",
+      "nicho": "Tecnologia e SaaS",
+      "instagram_handle": "inovativabr",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Leandro Salgadeiro — Mentoria Delivery de Salgados e Doces",
-      "nicho": "Delivery",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "Belo Horizonte/MG",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Individual",
-      "nicho": "Farmácias",
-      "instagram_handle": "jcpharma_",
-      "seguidores": "",
-      "cidade_uf": "Vitória/ES",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Do Zero ao SaaS — Mentoria",
+      "nome": "Mentoria Caio Martins",
       "nicho": "Tecnologia e SaaS",
       "instagram_handle": "",
       "seguidores": "",
@@ -74,23 +58,7 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Mentoria Completa Tráfego Pago",
-      "nicho": "Estratégias digitais",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Camila Hermano",
-      "nicho": "Importação",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Helder Leite",
+      "nome": "Up ...",
       "nicho": "Delivery",
       "instagram_handle": "",
       "seguidores": "",
@@ -98,7 +66,7 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Imperador dos Deliverys",
+      "nome": "Felipe Vecchi",
       "nicho": "Delivery",
       "instagram_handle": "",
       "seguidores": "",
@@ -106,32 +74,24 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Instituto Pulsa Farma",
-      "nicho": "Farmácias",
+      "nome": "Volmar Machado",
+      "nicho": "Tecnologia e SaaS",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Karina Soeiro",
-      "nicho": "Farmácias",
-      "instagram_handle": "",
+      "nome": "Rogério Machado",
+      "nicho": "Supermercados",
+      "instagram_handle": "rogeriomachadomentor",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Mentores Magistrais",
-      "nicho": "Farmácias",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Ramon Figueiredo",
-      "nicho": "Importação",
+      "nome": "Delivery Mestre",
+      "nicho": "Delivery",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
