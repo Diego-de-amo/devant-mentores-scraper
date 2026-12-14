@@ -1,27 +1,27 @@
 {
-  "data": "2026-12-12",
+  "data": "2026-12-13",
   "nichos": [
-    "Supermercados",
     "Tecnologia e SaaS",
     "Delivery",
     "Mercado Livre e Shopee",
     "Importação",
     "Estratégias digitais",
     "Autopeças",
-    "E-commerce"
+    "E-commerce",
+    "Prestadores de serviço"
   ],
-  "buscas": 40,
+  "buscas": 46,
   "fetches": 40,
-  "anomalias_duckduckgo": 2,
+  "anomalias_duckduckgo": 23,
   "provedores": {
-    "duckduckgo": 37
+    "duckduckgo": 21
   },
   "bloqueios": {
-    "duckduckgo": 1,
-    "bing_irrelevante": 1
+    "duckduckgo": 21,
+    "bing_irrelevante": 2
   },
-  "candidatos": 146,
-  "enriquecimentos": 2,
+  "candidatos": 96,
+  "enriquecimentos": 9,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -29,86 +29,52 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 76,
     "instituicao": 3,
-    "sem_contato": 29,
-    "idioma": 1,
-    "artigo": 1,
-    "sem_publico": 24,
+    "duplicado": 54,
+    "sem_contato": 14,
+    "sem_publico": 17,
     "sem_mentoria": 3
   },
-  "aprovados": 9,
-  "novos": 9,
-  "csv_dia": "data/mentores_2026-12-12.csv",
+  "aprovados": 5,
+  "novos": 5,
+  "csv_dia": "data/mentores_2026-12-13.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "The Profit Blueprint — Formação de E-commerce",
-      "nicho": "E-commerce",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Melhor Software de Mentoria Empresarial em 2026",
+      "nome": "Desenvolvimento de Líderes de Tecnologia",
       "nicho": "Tecnologia e SaaS",
+      "instagram_handle": "onebrainbr",
+      "seguidores": "",
+      "cidade_uf": "Campinas/SP",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "NewHack",
+      "nicho": "Tecnologia e SaaS",
+      "instagram_handle": "newhack.vc",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "ACATE lança nova Plataforma de Mentores para impulsionar o crescimento ...",
+      "nicho": "Tecnologia e SaaS",
+      "instagram_handle": "acate.sc",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Empresário brasileiro fatura R$ 30 milhões no Mercado Livre e lança ...",
+      "nicho": "Mercado Livre e Shopee",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Carolina Monteiro",
-      "nicho": "E-commerce",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria de tráfego pago para empresários e donos",
+      "nome": "Thiago Quinteiro",
       "nicho": "Estratégias digitais",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "O Conselho do Ecommerce",
-      "nicho": "E-commerce",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Julio Marin",
-      "nicho": "E-commerce",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Thaís Araújo",
-      "nicho": "E-commerce",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "E-stant Academy",
-      "nicho": "Estratégias digitais",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Ecommerce Puro: o ecossistema que faz empresas crescerem",
-      "nicho": "E-commerce",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
