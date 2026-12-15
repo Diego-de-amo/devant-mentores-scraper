@@ -1,27 +1,27 @@
 {
-  "data": "2026-12-13",
+  "data": "2026-12-15",
   "nichos": [
-    "Tecnologia e SaaS",
-    "Delivery",
     "Mercado Livre e Shopee",
     "Importação",
     "Estratégias digitais",
     "Autopeças",
     "E-commerce",
-    "Prestadores de serviço"
+    "Prestadores de serviço",
+    "Marketing digital",
+    "Varejo"
   ],
-  "buscas": 46,
+  "buscas": 42,
   "fetches": 40,
   "anomalias_duckduckgo": 23,
   "provedores": {
-    "duckduckgo": 21
+    "duckduckgo": 16
   },
   "bloqueios": {
-    "duckduckgo": 21,
-    "bing_irrelevante": 2
+    "duckduckgo": 20,
+    "bing_irrelevante": 3
   },
-  "candidatos": 96,
-  "enriquecimentos": 9,
+  "candidatos": 74,
+  "enriquecimentos": 4,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -29,52 +29,67 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
+    "duplicado": 38,
+    "sem_contato": 17,
     "instituicao": 3,
-    "duplicado": 54,
-    "sem_contato": 14,
-    "sem_publico": 17,
-    "sem_mentoria": 3
+    "sem_publico": 9
   },
-  "aprovados": 5,
-  "novos": 5,
-  "csv_dia": "data/mentores_2026-12-13.csv",
+  "aprovados": 7,
+  "novos": 7,
+  "csv_dia": "data/mentores_2026-12-15.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Desenvolvimento de Líderes de Tecnologia",
-      "nicho": "Tecnologia e SaaS",
-      "instagram_handle": "onebrainbr",
-      "seguidores": "",
-      "cidade_uf": "Campinas/SP",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "NewHack",
-      "nicho": "Tecnologia e SaaS",
-      "instagram_handle": "newhack.vc",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "ACATE lança nova Plataforma de Mentores para impulsionar o crescimento ...",
-      "nicho": "Tecnologia e SaaS",
-      "instagram_handle": "acate.sc",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Empresário brasileiro fatura R$ 30 milhões no Mercado Livre e lança ...",
-      "nicho": "Mercado Livre e Shopee",
+      "nome": "Adriano Gianini — tráfego pago com Google e Meta Ads",
+      "nicho": "Estratégias digitais",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Thiago Quinteiro",
+      "nome": "Bazeggio Consultoria",
+      "nicho": "Importação",
+      "instagram_handle": "bazeggio_mentoria",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Harpia Performance",
+      "nicho": "Mercado Livre e Shopee",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "São Paulo/SP",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Joel Jota",
       "nicho": "Estratégias digitais",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Maristo",
+      "nicho": "Estratégias digitais",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Renato Cruz",
+      "nicho": "Estratégias digitais",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de Importação da China — Vitor Mazzini",
+      "nicho": "Importação",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
