@@ -26,19 +26,19 @@
     "Vendas",
     "Gestão"
   ],
-  "buscas": 89,
-  "fetches": 28,
+  "buscas": 75,
+  "fetches": 14,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 6,
-    "bing": 9
+    "duckduckgo": 3,
+    "bing": 2
   },
   "bloqueios": {
-    "duckduckgo": 49,
-    "bing_irrelevante": 8
+    "duckduckgo": 48,
+    "bing_irrelevante": 10
   },
-  "candidatos": 29,
-  "enriquecimentos": 9,
+  "candidatos": 15,
+  "enriquecimentos": 2,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,13 +46,21 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 25,
-    "sem_contato": 3,
+    "duplicado": 13,
     "sem_publico": 1
   },
-  "aprovados": 0,
-  "novos": 0,
-  "csv_dia": "",
+  "aprovados": 1,
+  "novos": 1,
+  "csv_dia": "data/mentores_2026-12-16.csv",
   "erros": [],
-  "mentores": []
+  "mentores": [
+    {
+      "nome": "Guelcos",
+      "nicho": "Importação",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    }
+  ]
 }
