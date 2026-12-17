@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "nichos": [
-    "Importação",
     "Estratégias digitais",
     "Autopeças",
     "E-commerce",
@@ -24,21 +23,22 @@
     "Educação",
     "Infoprodutores",
     "Vendas",
-    "Gestão"
+    "Gestão",
+    "Advocacia"
   ],
-  "buscas": 75,
-  "fetches": 14,
+  "buscas": 82,
+  "fetches": 9,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 3,
-    "bing": 2
+    "duckduckgo": 2,
+    "bing": 6
   },
   "bloqueios": {
     "duckduckgo": 48,
     "bing_irrelevante": 10
   },
-  "candidatos": 15,
-  "enriquecimentos": 2,
+  "candidatos": 10,
+  "enriquecimentos": 6,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,21 +46,14 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 13,
-    "sem_publico": 1
+    "duplicado": 7,
+    "instituicao": 1,
+    "sem_contato": 1,
+    "sem_mentoria": 1
   },
-  "aprovados": 1,
-  "novos": 1,
-  "csv_dia": "data/mentores_2026-12-16.csv",
+  "aprovados": 0,
+  "novos": 0,
+  "csv_dia": "",
   "erros": [],
-  "mentores": [
-    {
-      "nome": "Guelcos",
-      "nicho": "Importação",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    }
-  ]
+  "mentores": []
 }
