@@ -1,24 +1,44 @@
 {
-  "data": "2026-12-18",
+  "data": "2026-12-19",
   "nichos": [
-    "Autopeças",
     "E-commerce",
     "Prestadores de serviço",
     "Marketing digital",
     "Varejo",
     "Food service",
     "Clínicas e saúde",
-    "Estética"
+    "Estética",
+    "Odontologia",
+    "Imobiliário",
+    "Construção",
+    "Agro",
+    "Indústria",
+    "Franquias",
+    "Moda",
+    "Beleza",
+    "Academias e fitness",
+    "Pet",
+    "Educação",
+    "Infoprodutores",
+    "Vendas",
+    "Gestão",
+    "Advocacia",
+    "Transportadoras e logística",
+    "Oficinas mecânicas"
   ],
-  "buscas": 43,
+  "buscas": 87,
   "fetches": 40,
-  "anomalias_duckduckgo": 0,
+  "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 43
+    "duckduckgo": 13,
+    "bing": 8
   },
-  "bloqueios": {},
-  "candidatos": 147,
-  "enriquecimentos": 10,
+  "bloqueios": {
+    "duckduckgo": 48,
+    "bing_irrelevante": 5
+  },
+  "candidatos": 56,
+  "enriquecimentos": 8,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -26,44 +46,20 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 85,
+    "duplicado": 40,
+    "sem_mentoria": 3,
+    "sem_contato": 3,
     "instituicao": 1,
-    "sem_contato": 20,
-    "seguidores": 1,
-    "sem_publico": 22,
-    "sem_mentoria": 2
+    "sem_publico": 4,
+    "artigo": 1
   },
-  "aprovados": 16,
-  "novos": 16,
-  "csv_dia": "data/mentores_2026-12-18.csv",
+  "aprovados": 4,
+  "novos": 4,
+  "csv_dia": "data/mentores_2026-12-19.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "MD Mentoria Estética",
-      "nicho": "Estética",
-      "instagram_handle": "mdmentoriaestetica",
-      "seguidores": "1834",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Agency Club",
-      "nicho": "Marketing digital",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Clodoaldo Paizinho",
-      "nicho": "Autopeças",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria estratégica para empresários e líderes de RH",
+      "nome": "One",
       "nicho": "Prestadores de serviço",
       "instagram_handle": "",
       "seguidores": "",
@@ -71,7 +67,7 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Ponto do Empreendedor — Consultoria & Mentoria Empresarial",
+      "nome": "Grow Negócios",
       "nicho": "Prestadores de serviço",
       "instagram_handle": "",
       "seguidores": "",
@@ -79,7 +75,7 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Agência Oliveira",
+      "nome": "Mentoria de Marketing e Vendas para Empresas",
       "nicho": "Marketing digital",
       "instagram_handle": "",
       "seguidores": "",
@@ -87,79 +83,7 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Julia Ottoni e Cleiton ...",
-      "nicho": "Estética",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria e consultoria para donos de clínicas multidisciplinares de ...",
-      "nicho": "Clínicas e saúde",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria gastronômica para donos de restaurante",
-      "nicho": "Food service",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Next Ecommerce 2 Organico",
-      "nicho": "E-commerce",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "OLIVA Academy — Mentorias para donos de restaurante",
-      "nicho": "Food service",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Pedro Álvares",
-      "nicho": "Marketing digital",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Acelerador de Clínicas Estética (ACE)",
-      "nicho": "Estética",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Elleva Mentoring",
-      "nicho": "Estética",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Liderança Médica IA",
-      "nicho": "Clínicas e saúde",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria de marketing digital: como funciona e quanto custa",
+      "nome": "Ultralize",
       "nicho": "Marketing digital",
       "instagram_handle": "",
       "seguidores": "",
