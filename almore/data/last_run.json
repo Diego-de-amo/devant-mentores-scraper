@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-20",
+  "data": "2026-12-21",
   "nichos": [
-    "Prestadores de serviço",
     "Marketing digital",
     "Varejo",
     "Food service",
@@ -24,21 +23,22 @@
     "Advocacia",
     "Transportadoras e logística",
     "Oficinas mecânicas",
-    "Farmácias"
+    "Farmácias",
+    "Supermercados"
   ],
-  "buscas": 100,
-  "fetches": 40,
+  "buscas": 89,
+  "fetches": 30,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 12,
-    "bing": 15
+    "duckduckgo": 6,
+    "bing": 9
   },
   "bloqueios": {
-    "duckduckgo": 48,
-    "bing_irrelevante": 5
+    "duckduckgo": 49,
+    "bing_irrelevante": 8
   },
-  "candidatos": 60,
-  "enriquecimentos": 15,
+  "candidatos": 33,
+  "enriquecimentos": 9,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,53 +46,20 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 42,
-    "instituicao": 1,
-    "sem_publico": 9,
+    "duplicado": 24,
+    "sem_mentoria": 2,
     "sem_contato": 2,
-    "sem_mentoria": 1
+    "sem_publico": 4
   },
-  "aprovados": 5,
-  "novos": 5,
-  "csv_dia": "data/mentores_2026-12-20.csv",
+  "aprovados": 1,
+  "novos": 1,
+  "csv_dia": "data/mentores_2026-12-21.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Dms Partners",
-      "nicho": "Prestadores de serviço",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Donos de pequenos negócios podem ampliar seus conhecimentos sobre ...",
+      "nome": "Transforma Tu Marca",
       "nicho": "Marketing digital",
-      "instagram_handle": "sebrae",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Sobre a Ultralize: Mentoria para Donos de Agência de Marketing",
-      "nicho": "Marketing digital",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria empresarial com IA para pequenas empresas",
-      "nicho": "Prestadores de serviço",
-      "instagram_handle": "my.mentor.ia",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Micromentor",
-      "nicho": "Prestadores de serviço",
-      "instagram_handle": "",
+      "instagram_handle": "vilmanunez",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
