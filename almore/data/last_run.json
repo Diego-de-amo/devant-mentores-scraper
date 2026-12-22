@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-21",
+  "data": "2026-12-22",
   "nichos": [
-    "Marketing digital",
     "Varejo",
     "Food service",
     "Clínicas e saúde",
@@ -24,21 +23,22 @@
     "Transportadoras e logística",
     "Oficinas mecânicas",
     "Farmácias",
-    "Supermercados"
+    "Supermercados",
+    "Tecnologia e SaaS"
   ],
-  "buscas": 89,
-  "fetches": 30,
+  "buscas": 92,
+  "fetches": 40,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 6,
-    "bing": 9
+    "duckduckgo": 12,
+    "bing": 10
   },
   "bloqueios": {
-    "duckduckgo": 49,
-    "bing_irrelevante": 8
+    "duckduckgo": 48,
+    "bing_irrelevante": 6
   },
-  "candidatos": 33,
-  "enriquecimentos": 9,
+  "candidatos": 51,
+  "enriquecimentos": 11,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,20 +46,21 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 24,
-    "sem_mentoria": 2,
-    "sem_contato": 2,
-    "sem_publico": 4
+    "duplicado": 34,
+    "instituicao": 1,
+    "sem_contato": 7,
+    "sem_publico": 7,
+    "sem_mentoria": 1
   },
   "aprovados": 1,
   "novos": 1,
-  "csv_dia": "data/mentores_2026-12-21.csv",
+  "csv_dia": "data/mentores_2026-12-22.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Transforma Tu Marca",
-      "nicho": "Marketing digital",
-      "instagram_handle": "vilmanunez",
+      "nome": "Mentora Doc",
+      "nicho": "Clínicas e saúde",
+      "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
       "menciona_contador_parceiro": "no"
