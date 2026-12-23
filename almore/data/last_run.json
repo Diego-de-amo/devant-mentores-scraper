@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "nichos": [
-    "Varejo",
     "Food service",
     "Clínicas e saúde",
     "Estética",
@@ -9,36 +8,17 @@
     "Imobiliário",
     "Construção",
     "Agro",
-    "Indústria",
-    "Franquias",
-    "Moda",
-    "Beleza",
-    "Academias e fitness",
-    "Pet",
-    "Educação",
-    "Infoprodutores",
-    "Vendas",
-    "Gestão",
-    "Advocacia",
-    "Transportadoras e logística",
-    "Oficinas mecânicas",
-    "Farmácias",
-    "Supermercados",
-    "Tecnologia e SaaS"
+    "Indústria"
   ],
-  "buscas": 92,
+  "buscas": 47,
   "fetches": 40,
-  "anomalias_duckduckgo": 50,
+  "anomalias_duckduckgo": 0,
   "provedores": {
-    "duckduckgo": 12,
-    "bing": 10
+    "duckduckgo": 47
   },
-  "bloqueios": {
-    "duckduckgo": 48,
-    "bing_irrelevante": 6
-  },
-  "candidatos": 51,
-  "enriquecimentos": 11,
+  "bloqueios": {},
+  "candidatos": 153,
+  "enriquecimentos": 14,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,20 +26,198 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 34,
+    "duplicado": 86,
+    "idioma": 2,
     "instituicao": 1,
-    "sem_contato": 7,
-    "sem_publico": 7,
-    "sem_mentoria": 1
+    "sem_contato": 14,
+    "sem_publico": 22,
+    "seguidores": 1,
+    "sem_mentoria": 4
   },
-  "aprovados": 1,
-  "novos": 1,
-  "csv_dia": "data/mentores_2026-12-22.csv",
+  "aprovados": 23,
+  "novos": 23,
+  "csv_dia": "data/mentores_2026-12-23.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Mentora Doc",
+      "nome": "Dr. André Valente",
       "nicho": "Clínicas e saúde",
+      "instagram_handle": "dr.andrevalente",
+      "seguidores": "27000",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "iLuminers Mentoria Imobiliária",
+      "nicho": "Imobiliário",
+      "instagram_handle": "iluminers.br",
+      "seguidores": "3",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "O TOPO DAS CLÍNICAS",
+      "nicho": "Clínicas e saúde",
+      "instagram_handle": "eternumoficial_",
+      "seguidores": "14000",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "DOCLEGACY",
+      "nicho": "Clínicas e saúde",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Cello Menezes",
+      "nicho": "Clínicas e saúde",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Consulak",
+      "nicho": "Indústria",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Grifo Academy",
+      "nicho": "Construção",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentor Capital Group",
+      "nicho": "Indústria",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mesa dos Donos",
+      "nicho": "Indústria",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Programa Mentoria Para Mulheres",
+      "nicho": "Indústria",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Agribusiness Consultoria",
+      "nicho": "Agro",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Alexandre Fadel Advogados",
+      "nicho": "Imobiliário",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Alto Impacto",
+      "nicho": "Indústria",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Caio Meneghetti",
+      "nicho": "Indústria",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Empresário cearense lança mentoria para ajudar donos de restaurantes a ...",
+      "nicho": "Food service",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria prática para empresários e líderes que querem estruturar o ...",
+      "nicho": "Construção",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Odonto InvictuS",
+      "nicho": "Odontologia",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Curso Gestão do Agronegócio",
+      "nicho": "Agro",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Escritório Santos Advocacia",
+      "nicho": "Odontologia",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Incorpora Quantum",
+      "nicho": "Imobiliário",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de Marketing Imobiliário e IA para Corretores",
+      "nicho": "Imobiliário",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria do IST Produtividade ajuda indústrias a reduzir custos e ...",
+      "nicho": "Indústria",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria empresarial para imobiliárias e empresas do mercado ...",
+      "nicho": "Imobiliário",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
