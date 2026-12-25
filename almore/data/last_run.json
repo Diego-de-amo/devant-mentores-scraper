@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "nichos": [
-    "Clínicas e saúde",
     "Estética",
     "Odontologia",
     "Imobiliário",
@@ -24,21 +23,22 @@
     "Supermercados",
     "Tecnologia e SaaS",
     "Delivery",
-    "Mercado Livre e Shopee"
+    "Mercado Livre e Shopee",
+    "Importação"
   ],
-  "buscas": 82,
-  "fetches": 33,
+  "buscas": 73,
+  "fetches": 15,
   "anomalias_duckduckgo": 50,
   "provedores": {
-    "duckduckgo": 6,
-    "bing": 8
+    "duckduckgo": 3,
+    "bing": 1
   },
   "bloqueios": {
     "duckduckgo": 48,
-    "bing_irrelevante": 6
+    "bing_irrelevante": 10
   },
-  "candidatos": 35,
-  "enriquecimentos": 6,
+  "candidatos": 16,
+  "enriquecimentos": 1,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,35 +46,18 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 19,
+    "duplicado": 10,
     "sem_contato": 3,
-    "sem_publico": 8,
     "idioma": 1,
-    "sem_mentoria": 1
+    "sem_publico": 1
   },
-  "aprovados": 3,
-  "novos": 3,
-  "csv_dia": "data/mentores_2026-12-24.csv",
+  "aprovados": 1,
+  "novos": 1,
+  "csv_dia": "data/mentores_2026-12-25.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Mentora de negocios de Peluquería y Estética",
-      "nicho": "Estética",
-      "instagram_handle": "naroagarnaiz",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Auctus Club — Mentoria de vendas para médicos",
-      "nicho": "Clínicas e saúde",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Clínica Lucrativa",
+      "nome": "Legend Academy",
       "nicho": "Estética",
       "instagram_handle": "",
       "seguidores": "",
