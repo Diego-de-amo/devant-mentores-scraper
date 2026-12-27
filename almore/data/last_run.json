@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-26",
+  "data": "2026-12-27",
   "nichos": [
-    "Odontologia",
     "Imobiliário",
     "Construção",
     "Agro",
@@ -9,43 +8,102 @@
     "Franquias",
     "Moda",
     "Beleza",
-    "Academias e fitness",
-    "Pet",
-    "Educação",
-    "Infoprodutores",
-    "Vendas",
-    "Gestão",
-    "Advocacia",
-    "Transportadoras e logística",
-    "Oficinas mecânicas",
-    "Farmácias",
-    "Supermercados",
-    "Tecnologia e SaaS",
-    "Delivery",
-    "Mercado Livre e Shopee",
-    "Importação",
-    "Estratégias digitais"
+    "Academias e fitness"
   ],
-  "buscas": 70,
-  "fetches": 0,
-  "anomalias_duckduckgo": 50,
-  "provedores": {},
+  "buscas": 51,
+  "fetches": 40,
+  "anomalias_duckduckgo": 34,
+  "provedores": {
+    "duckduckgo": 15
+  },
   "bloqueios": {
-    "duckduckgo": 48,
-    "bing_irrelevante": 11
+    "duckduckgo": 32,
+    "bing_irrelevante": 2
   },
-  "candidatos": 0,
-  "enriquecimentos": 0,
+  "candidatos": 86,
+  "enriquecimentos": 17,
   "instagram": {
-    "tentativas": 0,
+    "tentativas": 1,
     "sucessos": 0,
-    "desligado": false,
-    "motivo": ""
+    "desligado": true,
+    "motivo": "LoginRequiredException"
   },
-  "descartes": {},
-  "aprovados": 0,
-  "novos": 0,
-  "csv_dia": "",
+  "descartes": {
+    "instituicao": 1,
+    "duplicado": 49,
+    "idioma": 2,
+    "sem_contato": 12,
+    "sem_publico": 13,
+    "sem_mentoria": 1
+  },
+  "aprovados": 8,
+  "novos": 8,
+  "csv_dia": "data/mentores_2026-12-27.csv",
   "erros": [],
-  "mentores": []
+  "mentores": [
+    {
+      "nome": "Mentores do Mercado Imobiliário",
+      "nicho": "Imobiliário",
+      "instagram_handle": "dieide_corretora",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Fernando Lopa — Mentor de Carreiras e Negócios no Agro. Mentoria On ...",
+      "nicho": "Agro",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "Alegrete/RS",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Corretor de Imóveis",
+      "nicho": "Imobiliário",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Ricardo Dutra",
+      "nicho": "Imobiliário",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "João Augusto Reis",
+      "nicho": "Imobiliário",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Marcos Mello",
+      "nicho": "Indústria",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Agricompany: conheça a mentoria especializada no agronegócio",
+      "nicho": "Agro",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "aprendaasercorretorrural |",
+      "nicho": "Agro",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    }
+  ]
 }
