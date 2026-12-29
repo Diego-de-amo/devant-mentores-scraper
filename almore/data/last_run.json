@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "nichos": [
-    "Construção",
     "Agro",
     "Indústria",
     "Franquias",
@@ -24,25 +23,33 @@
     "Importação",
     "Estratégias digitais",
     "Autopeças",
-    "E-commerce"
+    "E-commerce",
+    "Prestadores de serviço"
   ],
-  "buscas": 70,
-  "fetches": 0,
+  "buscas": 79,
+  "fetches": 13,
   "anomalias_duckduckgo": 50,
-  "provedores": {},
+  "provedores": {
+    "duckduckgo": 3,
+    "bing": 4
+  },
   "bloqueios": {
     "duckduckgo": 48,
-    "bing_irrelevante": 11
+    "bing_irrelevante": 10
   },
-  "candidatos": 0,
-  "enriquecimentos": 0,
+  "candidatos": 14,
+  "enriquecimentos": 4,
   "instagram": {
-    "tentativas": 0,
+    "tentativas": 1,
     "sucessos": 0,
-    "desligado": false,
-    "motivo": ""
+    "desligado": true,
+    "motivo": "LoginRequiredException"
   },
-  "descartes": {},
+  "descartes": {
+    "duplicado": 12,
+    "sem_publico": 1,
+    "sem_contato": 1
+  },
   "aprovados": 0,
   "novos": 0,
   "csv_dia": "",
