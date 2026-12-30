@@ -1,7 +1,6 @@
 {
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "nichos": [
-    "Agro",
     "Indústria",
     "Franquias",
     "Moda",
@@ -9,36 +8,20 @@
     "Academias e fitness",
     "Pet",
     "Educação",
-    "Infoprodutores",
-    "Vendas",
-    "Gestão",
-    "Advocacia",
-    "Transportadoras e logística",
-    "Oficinas mecânicas",
-    "Farmácias",
-    "Supermercados",
-    "Tecnologia e SaaS",
-    "Delivery",
-    "Mercado Livre e Shopee",
-    "Importação",
-    "Estratégias digitais",
-    "Autopeças",
-    "E-commerce",
-    "Prestadores de serviço"
+    "Infoprodutores"
   ],
-  "buscas": 79,
-  "fetches": 13,
-  "anomalias_duckduckgo": 50,
+  "buscas": 48,
+  "fetches": 40,
+  "anomalias_duckduckgo": 25,
   "provedores": {
-    "duckduckgo": 3,
-    "bing": 4
+    "duckduckgo": 21
   },
   "bloqueios": {
-    "duckduckgo": 48,
-    "bing_irrelevante": 10
+    "duckduckgo": 23,
+    "bing_irrelevante": 2
   },
-  "candidatos": 14,
-  "enriquecimentos": 4,
+  "candidatos": 103,
+  "enriquecimentos": 13,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -46,13 +29,105 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 12,
-    "sem_publico": 1,
-    "sem_contato": 1
+    "duplicado": 50,
+    "sem_publico": 20,
+    "sem_contato": 18,
+    "instituicao": 1,
+    "idioma": 1,
+    "sem_mentoria": 2
   },
-  "aprovados": 0,
-  "novos": 0,
-  "csv_dia": "",
+  "aprovados": 11,
+  "novos": 11,
+  "csv_dia": "data/mentores_2026-12-30.csv",
   "erros": [],
-  "mentores": []
+  "mentores": [
+    {
+      "nome": "Twygo",
+      "nicho": "Indústria",
+      "instagram_handle": "twygoficial",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Bruno Rodrigues",
+      "nicho": "Academias e fitness",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria Oktos Para Empresários e Dirigentes",
+      "nicho": "Academias e fitness",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Cristiano Brito",
+      "nicho": "Beleza",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Grupo Fitness Mindset",
+      "nicho": "Academias e fitness",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria e Coaching para Empreendedores",
+      "nicho": "Moda",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria e Treinamentos em Franquias",
+      "nicho": "Franquias",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria empresarial impulsiona profissionalização de salões de beleza ...",
+      "nicho": "Beleza",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Têxtil Club",
+      "nicho": "Moda",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Tu Ecom",
+      "nicho": "Moda",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Oficina de Franquias",
+      "nicho": "Franquias",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    }
+  ]
 }
