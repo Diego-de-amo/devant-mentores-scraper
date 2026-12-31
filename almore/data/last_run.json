@@ -1,27 +1,27 @@
 {
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "nichos": [
-    "Indústria",
     "Franquias",
     "Moda",
     "Beleza",
     "Academias e fitness",
     "Pet",
     "Educação",
-    "Infoprodutores"
+    "Infoprodutores",
+    "Vendas"
   ],
-  "buscas": 48,
+  "buscas": 39,
   "fetches": 40,
-  "anomalias_duckduckgo": 25,
+  "anomalias_duckduckgo": 22,
   "provedores": {
-    "duckduckgo": 21
+    "duckduckgo": 15
   },
   "bloqueios": {
-    "duckduckgo": 23,
+    "duckduckgo": 20,
     "bing_irrelevante": 2
   },
-  "candidatos": 103,
-  "enriquecimentos": 13,
+  "candidatos": 72,
+  "enriquecimentos": 4,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -29,44 +29,20 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 50,
-    "sem_publico": 20,
-    "sem_contato": 18,
+    "duplicado": 44,
+    "sem_contato": 15,
+    "artigo": 1,
     "instituicao": 1,
-    "idioma": 1,
-    "sem_mentoria": 2
+    "sem_publico": 7,
+    "sem_mentoria": 1
   },
-  "aprovados": 11,
-  "novos": 11,
-  "csv_dia": "data/mentores_2026-12-30.csv",
+  "aprovados": 3,
+  "novos": 3,
+  "csv_dia": "data/mentores_2026-12-31.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Twygo",
-      "nicho": "Indústria",
-      "instagram_handle": "twygoficial",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Bruno Rodrigues",
-      "nicho": "Academias e fitness",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria Oktos Para Empresários e Dirigentes",
-      "nicho": "Academias e fitness",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Cristiano Brito",
+      "nome": "Mentoria O Novo Salão Beleza",
       "nicho": "Beleza",
       "instagram_handle": "",
       "seguidores": "",
@@ -74,31 +50,7 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Grupo Fitness Mindset",
-      "nicho": "Academias e fitness",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria e Coaching para Empreendedores",
-      "nicho": "Moda",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria e Treinamentos em Franquias",
-      "nicho": "Franquias",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Mentoria empresarial impulsiona profissionalização de salões de beleza ...",
+      "nome": "Raniele Cavalcante",
       "nicho": "Beleza",
       "instagram_handle": "",
       "seguidores": "",
@@ -106,24 +58,8 @@
       "menciona_contador_parceiro": "no"
     },
     {
-      "nome": "Têxtil Club",
-      "nicho": "Moda",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Tu Ecom",
-      "nicho": "Moda",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Oficina de Franquias",
-      "nicho": "Franquias",
+      "nome": "Iara Silva",
+      "nicho": "Beleza",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
