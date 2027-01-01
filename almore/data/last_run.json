@@ -1,27 +1,27 @@
 {
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "nichos": [
-    "Franquias",
     "Moda",
     "Beleza",
     "Academias e fitness",
     "Pet",
     "Educação",
     "Infoprodutores",
-    "Vendas"
+    "Vendas",
+    "Gestão"
   ],
-  "buscas": 39,
+  "buscas": 43,
   "fetches": 40,
-  "anomalias_duckduckgo": 22,
+  "anomalias_duckduckgo": 26,
   "provedores": {
     "duckduckgo": 15
   },
   "bloqueios": {
-    "duckduckgo": 20,
+    "duckduckgo": 24,
     "bing_irrelevante": 2
   },
-  "candidatos": 72,
-  "enriquecimentos": 4,
+  "candidatos": 65,
+  "enriquecimentos": 8,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -29,37 +29,20 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 44,
-    "sem_contato": 15,
-    "artigo": 1,
+    "duplicado": 42,
+    "sem_contato": 11,
     "instituicao": 1,
-    "sem_publico": 7,
-    "sem_mentoria": 1
+    "artigo": 1,
+    "sem_publico": 9
   },
-  "aprovados": 3,
-  "novos": 3,
-  "csv_dia": "data/mentores_2026-12-31.csv",
+  "aprovados": 1,
+  "novos": 1,
+  "csv_dia": "data/mentores_2027-01-01.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Mentoria O Novo Salão Beleza",
-      "nicho": "Beleza",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Raniele Cavalcante",
-      "nicho": "Beleza",
-      "instagram_handle": "",
-      "seguidores": "",
-      "cidade_uf": "",
-      "menciona_contador_parceiro": "no"
-    },
-    {
-      "nome": "Iara Silva",
-      "nicho": "Beleza",
+      "nome": "Carina Matos",
+      "nicho": "Pet",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
