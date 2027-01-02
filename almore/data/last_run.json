@@ -1,27 +1,27 @@
 {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "nichos": [
-    "Moda",
     "Beleza",
     "Academias e fitness",
     "Pet",
     "Educação",
     "Infoprodutores",
     "Vendas",
-    "Gestão"
+    "Gestão",
+    "Advocacia"
   ],
-  "buscas": 43,
+  "buscas": 44,
   "fetches": 40,
-  "anomalias_duckduckgo": 26,
+  "anomalias_duckduckgo": 12,
   "provedores": {
-    "duckduckgo": 15
+    "duckduckgo": 30
   },
   "bloqueios": {
-    "duckduckgo": 24,
+    "duckduckgo": 10,
     "bing_irrelevante": 2
   },
-  "candidatos": 65,
-  "enriquecimentos": 8,
+  "candidatos": 137,
+  "enriquecimentos": 5,
   "instagram": {
     "tentativas": 1,
     "sucessos": 0,
@@ -29,20 +29,60 @@
     "motivo": "LoginRequiredException"
   },
   "descartes": {
-    "duplicado": 42,
-    "sem_contato": 11,
+    "duplicado": 74,
     "instituicao": 1,
-    "artigo": 1,
-    "sem_publico": 9
+    "idioma": 1,
+    "sem_contato": 20,
+    "sem_publico": 35
   },
-  "aprovados": 1,
-  "novos": 1,
-  "csv_dia": "data/mentores_2027-01-01.csv",
+  "aprovados": 6,
+  "novos": 6,
+  "csv_dia": "data/mentores_2027-01-02.csv",
   "erros": [],
   "mentores": [
     {
-      "nome": "Carina Matos",
-      "nicho": "Pet",
+      "nome": "Conexão Ballet Online",
+      "nicho": "Educação",
+      "instagram_handle": "conexao.ballet.online",
+      "seguidores": "6219",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de Negócios para Empresários e Gestores",
+      "nicho": "Gestão",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Mentoria de Vendas e Liderança Comercial",
+      "nicho": "Vendas",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Syncronix",
+      "nicho": "Infoprodutores",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "TeuSócio",
+      "nicho": "Gestão",
+      "instagram_handle": "",
+      "seguidores": "",
+      "cidade_uf": "",
+      "menciona_contador_parceiro": "no"
+    },
+    {
+      "nome": "Software para escolas particulares",
+      "nicho": "Educação",
       "instagram_handle": "",
       "seguidores": "",
       "cidade_uf": "",
